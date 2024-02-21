@@ -34,4 +34,6 @@ To register an account, use this block:
 
 **Run the block, and check the inspect console for results.**
 
-The output of this reporter will turn True upon success.
+The output of this reporter will turn `true` upon success.
+
+![register account success reporter](https://github.com/cloudlink-omega/extension/assets/12957745/f0678bea-24f0-4000-a454-7322ed040ed5)
