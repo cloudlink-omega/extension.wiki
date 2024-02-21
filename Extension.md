@@ -20,3 +20,18 @@ These blocks are used for interacting with the CLΩ service.
 ![select extension menu](https://github.com/cloudlink-omega/extension/assets/12957745/45e53aed-114f-427b-912b-004b954a5d83)
 
 5. Click load. You're done!
+
+# Register account
+To register an account, use this block:
+
+![register account block](https://github.com/cloudlink-omega/extension/assets/12957745/57703d6e-35a4-4ce7-80de-1e7b0b52be19)
+
+...and fill in the parameters accordingly. 
+
+* The username must be at least 3 characters long, and no longer than 20.
+* The password must be at least 8 characters long, and no longer than 128.
+* A valid email address must be provided.
+
+**Run the block, and check the inspect console for results.**
+
+The output of this reporter will turn True upon success.
