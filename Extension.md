@@ -54,6 +54,11 @@ The output of this reporter will turn `true` upon success.
 
 ![login account success reporter](https://github.com/cloudlink-omega/extension/assets/12957745/dcf95e13-cede-463f-956c-155910ed426c)
 
-If `true`, the output of this reporter will also change, which can be used to authenticate your CL5 session.
+If `true`, the output of this reporter will also change, which can be used with the CL5 extension's `Authenticate with token` block.
 
 ![session token reporter](https://github.com/cloudlink-omega/extension/assets/12957745/036014f1-e4a6-40e5-b62e-a8ff93a77544)
+
+# Getting a Signaling Server URL
+The CLΩ Extension includes a URL generator for connecting to a game. Utilizing a provided UGI (Unique Game Identifier), you can use this block with the CL5 extension's `Connect to Signaling Server` block.
+
+![get server url block](https://github.com/cloudlink-omega/extension/assets/12957745/c7b1ee03-466c-4980-951c-320326dfa0c6)
