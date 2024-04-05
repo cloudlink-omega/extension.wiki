@@ -5,7 +5,7 @@
 These blocks are used for interacting with the CLΩ service.
 
 ## Loading the CLΩ Extension
-1. Download the latest copy of the extension from this repo.
+1. Download the latest copy of the extension [here](https://github.com/cloudlink-omega/extension/blob/main/dist/index.global.formatted.js).
 2. Open [Turbowarp Editor.](https://turbowarp.org/editor) (**Turbowarp Desktop is currently NOT supported**)
 3. Open the Extensions menu:
 
@@ -56,9 +56,16 @@ The output of this reporter will turn `true` upon success.
 
 If `true`, the output of this reporter will also change, which can be used with the CL5 extension's `Authenticate with token` block.
 
-![session token reporter](https://github.com/cloudlink-omega/extension/assets/12957745/036014f1-e4a6-40e5-b62e-a8ff93a77544)
+![block_4_5_2024-5_32_17 PM](https://github.com/cloudlink-omega/extension/assets/12957745/d364463a-850e-42bc-8366-e2c2398ba012)
+
 
 # Getting a Signaling Server URL
 The CLΩ Extension includes a URL generator for connecting to a game. Utilizing a provided UGI (Unique Game Identifier), you can use this block with the CL5 extension's `Connect to Signaling Server` block.
 
-![get server url block](https://github.com/cloudlink-omega/extension/assets/12957745/c7b1ee03-466c-4980-951c-320326dfa0c6)
+To change UGI:
+
+![change ugi](https://github.com/cloudlink-omega/extension/assets/12957745/32d1c7aa-4510-49d5-93f9-c7b617c5da20)
+
+To get a URL:
+
+![get ugi block](https://github.com/cloudlink-omega/extension/assets/12957745/33c75976-b3ae-4f86-bec8-fb66ff9a3ff3)
